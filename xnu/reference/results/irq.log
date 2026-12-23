@@ -1,0 +1,24 @@
+PASS pinned xnu-12377.121.6 sources and headers
+macosx 15.5 Apple clang version 17.0.0 (clang-1700.0.13.5)
+PASS macosx device_tree.c arm64
+PASS macosx pe_identify_machine.c arm64
+PASS macosx reader.c arm64
+PASS both pinned ArmCpu versions have identical mapGic input validation c4574b879093c1186045833f92823d708a8fc4a47dd17a044eb15e422ba19cef
+PASS FDT virtual timer PPI 11 corresponds to INTID 27, clock 19.2 MHz
+HOLD fresh stock XNU pe_arm_init_interrupts returned 0. No master tag or device_type timer. No MMIO calls.
+PASS fresh ArmCpu data, exact TB138FC ranges and 8 redistributors expected 0
+PASS fresh wrong type expected 31
+PASS fresh truncated regions expected 31
+PASS fresh outside bus window expected 31
+PASS fresh wrong board base expected 32
+PASS fresh different stride expected 32
+PASS fresh only 7 redistributors expected 32
+HOLD retry stock XNU pe_arm_init_interrupts returned 0. No master tag or device_type timer. No MMIO calls.
+PASS retry ArmCpu data, exact TB138FC ranges and 8 redistributors expected 0
+PASS retry wrong type expected 31
+PASS retry truncated regions expected 31
+PASS retry outside bus window expected 31
+PASS retry wrong board base expected 32
+PASS retry different stride expected 32
+PASS retry only 7 redistributors expected 32
+PASS host validation only. No physical mapping, interrupts, IOKit start or kernel boot.

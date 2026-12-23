@@ -1,0 +1,49 @@
+{
+  "model": "Lenovo TB138FC olivine",
+  "build": "14.0.820 ST",
+  "rows": [
+    [
+      "board",
+      "probe"
+    ],
+    [
+      "probe_address",
+      "fdt_address"
+    ],
+    [
+      "total",
+      "splash_size"
+    ],
+    [
+      "bank0_address",
+      "bank0_size"
+    ],
+    [
+      "bank1_address",
+      "bank1_size"
+    ]
+  ],
+  "display_hex": [
+    [
+      "138FC",
+      "A002"
+    ],
+    [
+      "00A0080000",
+      "00AFDFE000"
+    ],
+    [
+      "01FBB00000",
+      "0002300000"
+    ],
+    [
+      "0080000000",
+      "003BB00000"
+    ],
+    [
+      "00C0000000",
+      "01C0000000"
+    ]
+  ],
+  "evidence": "Device display, transcribed from a photograph"
+}

@@ -1,0 +1,47 @@
+{
+  "platform": "VMAPPLE DEVELOPMENT",
+  "compile_target": "arm64e-apple-macosx15.5.0",
+  "source": "ac9718fb1af618d5ce8678d0dc6e8a58f252216f",
+  "xnu": "12377.121.6",
+  "unmodified": [
+    {
+      "name": "arm_init.o",
+      "symbol": "arm_init",
+      "bytes": 143288,
+      "sha256": "ec020662ff9ee6aed092762086e034e06c364f90fdbb9ee009ac9255a40a68fa"
+    },
+    {
+      "name": "arm_vm_init.o",
+      "symbol": "arm_vm_init",
+      "bytes": 773608,
+      "sha256": "0c4667243d5f3e19aa6d65d489e7ca15086acf670c4897f9da82fef70dee23b3"
+    },
+    {
+      "name": "device_tree.o",
+      "symbol": "SecureDTInit",
+      "bytes": 41928,
+      "sha256": "8625ea0c68c38bfdbff74a12c8a589351fccb41b41c857c9c7a2ded23632ba9a"
+    },
+    {
+      "name": "pe_identify_machine.o",
+      "symbol": "pe_identify_machine",
+      "bytes": 19304,
+      "sha256": "bbc69af651217b25b166590d19fbe801e496f98cfc2ab10128f76810d7d5025e"
+    },
+    {
+      "name": "pe_init.o",
+      "symbol": "PE_init_platform",
+      "bytes": 147552,
+      "sha256": "e47f8107bb19ced89d42c3ed8afbe3407f059e0c0a967ef622926c0ab3e89ac8"
+    }
+  ],
+  "clock_trial": {
+    "name": "pe_identify_machine.o",
+    "symbol": "pe_identify_machine",
+    "bytes": 19480,
+    "sha256": "831daef994d7f8bc852f1bd49b7ad0f7739ffff9093617a5325a2a3922b3b401"
+  },
+  "linked_kernel": false,
+  "hardware_target_ready": false,
+  "tablet_write_count": 0
+}

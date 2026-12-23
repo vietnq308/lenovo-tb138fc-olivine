@@ -1,0 +1,8 @@
+PASS OlivineRngDxe one copy in FV
+PASS UniXNU one copy in FV
+PASS DarwinBoot one copy in FV
+PASS J716fIoConsoleBdsDxe one copy in FV
+EFI RNG GUID in uncompressed FV: 4
+EFI binaries with a direct reference: ['J716fIoConsoleBdsDxe', 'OlivineRngDxe', 'SecurityStubDxe', 'VariableRuntimeDxe']
+PASS provider and consumer included. Hardware TRNG remains unverified.
+FV SHA-256: b6f24226adae5619107cd4ed096395f24e7cc1f2a793b751d1255d2520c14a9d

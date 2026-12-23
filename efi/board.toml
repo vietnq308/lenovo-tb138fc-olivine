@@ -1,0 +1,16 @@
+# Partial Format 2 board description, hardware-only integration test.
+schema_version = 2
+[board]
+name = "olivine"
+soc = "SM8250"
+soc_source = "sm8250"
+os_profile = "macos-27.3-26C5035r"
+description = "Lenovo TB138FC ZUI 14.0.820, hardware interface lab"
+[device_tree]
+source = "device:dts/olivine.dts"
+include_dirs = ["device:dts"]
+[payload]
+# Only the high conventional-memory region tested in G001. No persistent storage.
+dram_size = "0x18000000"
+[payload.adt]
+owned_memory_size = "0x10000000"

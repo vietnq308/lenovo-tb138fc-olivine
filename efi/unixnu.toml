@@ -1,0 +1,16 @@
+version = 1
+[boot]
+default = "olivine"
+timeout = 4
+fallback_timeout = 5
+[ui]
+title = "UniXNU  /  Lenovo TB138FC  /  I001"
+layout = "landscape"
+console = "graphics"
+logo = false
+[[entry]]
+id = "olivine"
+title = "Apple ARM64 boot ABI test"
+type = "xnu"
+path = "/kernel.macho"
+args = "-v"

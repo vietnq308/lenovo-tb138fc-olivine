@@ -1,0 +1,84 @@
+K001 build evidence. Filtered lines from two local builds, paths normalized.
+
+Build 1, 3426 header-tree files, 18 IIG jobs
+IIG IOBufferMemoryDescriptor.h
+IIG IODMACommand.h
+IIG IODataQueueDispatchSource.h
+IIG IODispatchQueue.h
+IIG IODispatchSource.h
+IIG IOEventLink.h
+IIG IOExtensiblePaniclog.h
+IIG IOInterruptDispatchSource.h
+IIG IOMemoryDescriptor.h
+IIG IOMemoryMap.h
+IIG IOService.h
+IIG IOServiceNotificationDispatchSource.h
+IIG IOServiceStateNotificationDispatchSource.h
+IIG IOUserClient.h
+IIG IOUserServer.h
+IIG IOWorkGroup.h
+IIG OSAction.h
+IIG OSObject.h
+PASS libfirehose_kernel arm64
+PASS libfirehose_kernel arm64e
+$KWORK/obj/EXPORT_HDRS/libkern/libkern/amfi/amfi.h:35:10: fatal error: 'CoreEntitlements/V2/API.h' file not found
+$XNU/bsd/net/necp_client.c:79:10: fatal error: 'CodeSignature/Entitlements.h' file not found
+make[3]: *** No rule to make target `$KWORK/obj/DEVELOPMENT_ARM64_VMAPPLE//bsd/DEVELOPMENT/bsd.filelist', needed by `$KWORK/obj/DEVELOPMENT_ARM64_VMAPPLE//kernel.development.vmapple.unstripped.noctf'.  Stop.
+$KWORK/ArmDTPlatform/ArmDTPlatform.cpp:62:1: warning: no previous prototype for function 'armdt_platform_clock_register' [-Wmissing-prototypes]
+$KWORK/ArmDTPlatform/ArmDTPlatform.cpp:204:1: warning: function 'platformStageReset' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+$KWORK/ArmCpu/ArmCpu.cpp:1072:16: warning: no previous prototype for function 'armcpu_psci_idle_control' [-Wmissing-prototypes]
+$KWORK/ArmCpu/ArmCpu.cpp:1081:17: warning: no previous prototype for function 'armcpu_psci_set_parked_mask' [-Wmissing-prototypes]
+$KWORK/ArmCpu/ArmCpu.cpp:1090:16: warning: no previous prototype for function 'armcpu_spi_park_to_boot' [-Wmissing-prototypes]
+$KWORK/ArmCpu/ArmCpu.cpp:1413:17: warning: no previous prototype for function 'armcpu_gic_diag' [-Wmissing-prototypes]
+$KWORK/ArmCpu/ArmCpu.cpp:1443:17: warning: no previous prototype for function 'armcpu_sgi_selfprobe' [-Wmissing-prototypes]
+$KWORK/ArmCpu/ArmCpu.cpp:1496:17: warning: no previous prototype for function 'armcpu_ipi_selftest' [-Wmissing-prototypes]
+$KWORK/ArmCpu/ArmCpu.cpp:1513:16: warning: no previous prototype for function 'armcpu_sleep_register' [-Wmissing-prototypes]
+$KWORK/ArmCpu/ArmCpu.cpp:1522:16: warning: no previous prototype for function 'armcpu_sleep_register_deep' [-Wmissing-prototypes]
+$KWORK/ArmCpu/ArmCpu.cpp:1532:16: warning: no previous prototype for function 'armcpu_sleep_psci_control' [-Wmissing-prototypes]
+$KWORK/ArmCpu/ArmCpu.cpp:1553:1: warning: function 'sleepCoreOff' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+$KWORK/ArmCpu/ArmCpu.cpp:1913:21: warning: no previous prototype for function 'armcpu_spi_attach' [-Wmissing-prototypes]
+$KWORK/ArmCpu/ArmCpu.cpp:1925:21: warning: no previous prototype for function 'armcpu_spi_share' [-Wmissing-prototypes]
+$KWORK/ArmCpu/ArmCpu.cpp:1954:21: warning: no previous prototype for function 'armcpu_spi_mask' [-Wmissing-prototypes]
+$KWORK/ArmCpu/ArmCpu.cpp:1963:21: warning: no previous prototype for function 'armcpu_spi_count' [-Wmissing-prototypes]
+$KWORK/ArmCpu/ArmCpu.cpp:1980:21: warning: no previous prototype for function 'armcpu_stats_row' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1064:16: warning: no previous prototype for function 'armcpu_psci_idle_control' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1073:17: warning: no previous prototype for function 'armcpu_psci_set_parked_mask' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1082:16: warning: no previous prototype for function 'armcpu_spi_park_to_boot' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1401:17: warning: no previous prototype for function 'armcpu_gic_diag' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1431:17: warning: no previous prototype for function 'armcpu_sgi_selfprobe' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1484:17: warning: no previous prototype for function 'armcpu_ipi_selftest' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1497:16: warning: no previous prototype for function 'armcpu_sleep_register' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1506:16: warning: no previous prototype for function 'armcpu_sleep_register_deep' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1516:16: warning: no previous prototype for function 'armcpu_sleep_psci_control' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1537:1: warning: function 'sleepCoreOff' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1893:21: warning: no previous prototype for function 'armcpu_spi_attach' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1905:21: warning: no previous prototype for function 'armcpu_spi_share' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1934:21: warning: no previous prototype for function 'armcpu_spi_mask' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1943:21: warning: no previous prototype for function 'armcpu_spi_count' [-Wmissing-prototypes]
+$KWORK/ArmCpuCatalog/ArmCpu.cpp:1960:21: warning: no previous prototype for function 'armcpu_stats_row' [-Wmissing-prototypes]
+
+Build 2, 3426 header-tree files, 18 IIG jobs
+$KWORK/obj/EXPORT_HDRS/libkern/libkern/amfi/amfi.h:35:10: fatal error: 'CoreEntitlements/V2/API.h' file not found
+$XNU/bsd/net/necp_client.c:79:10: fatal error: 'CodeSignature/Entitlements.h' file not found
+make[3]: *** No rule to make target `$KWORK/obj/DEVELOPMENT_ARM64_VMAPPLE//bsd/DEVELOPMENT/bsd.filelist', needed by `$KWORK/obj/DEVELOPMENT_ARM64_VMAPPLE//kernel.development.vmapple.unstripped.noctf'.  Stop.
+32 warnings from driver compiles
+$KWORK/trial-olivine/pe_identify_machine.c:263:18: warning: variable 'pic_base' set but not used [-Wunused-but-set-variable]
+$KWORK/trial-olivine/pe_identify_machine.c:264:18: warning: variable 'timer_base' set but not used [-Wunused-but-set-variable]
+$KWORK/trial-olivine/pe_identify_machine.c:265:18: warning: variable 'soc_phys' set but not used [-Wunused-but-set-variable]
+PASS arm_init arm_init arm64e Mach-O object 143288
+PASS arm_vm_init arm_vm_init arm64e Mach-O object 773608
+PASS device_tree SecureDTInit arm64e Mach-O object 41928
+PASS pe_identify_machine pe_identify_machine arm64e Mach-O object 19304
+PASS pe_init PE_init_platform arm64e Mach-O object 147552
+PASS pe_identify_machine pe_identify_machine arm64e Mach-O object 19480
+PASS libfirehose_kernel arm64
+PASS libfirehose_kernel arm64e
+PASS arm_init arm_init arm64e Mach-O object 143336
+PASS arm_vm_init arm_vm_init arm64e Mach-O object 773656
+PASS device_tree SecureDTInit arm64e Mach-O object 41976
+PASS pe_identify_machine pe_identify_machine arm64e Mach-O object 19352
+PASS pe_init PE_init_platform arm64e Mach-O object 147600
+PASS pe_identify_machine pe_identify_machine arm64e Mach-O object 19576
+PASS independent build metadata objects.json
+PASS independent build metadata drivers.json
+PASS clean compile/host checks reproduced with expected build blockers

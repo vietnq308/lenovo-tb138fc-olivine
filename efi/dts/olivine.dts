@@ -1,0 +1,62 @@
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// TB138FC, not an Android replacement DTB. The memory node is intentionally limited.
+/dts-v1/;
+/include/ "sm8250.dtsi"
+/ {
+    model = "Lenovo TB138FC";
+    compatible = "lenovo,olivine", "qcom,sm8250";
+    memory@d0000000 {
+        device_type = "memory";
+        reg = <0 0xd0000000 0 0x18000000>;
+    };
+    timer {
+        compatible = "arm,armv8-timer";
+        interrupt-parent = <&intc>;
+        interrupts = <1 13 0xff08>, <1 14 0xff08>, <1 11 0xff08>, <1 12 0xff08>;
+        clock-frequency = <19200000>;
+    };
+    soc {
+        // Retain physical resources for driver bring-up. Do not publish drivers.
+        ufs@1d84000 {
+            compatible = "qcom,ufshc";
+            reg = <0 0x1d84000 0 0x3000>, <0 0x1d90000 0 0x8000>;
+            reg-names = "ufs_mem", "ufs_ice";
+            interrupt-parent = <&intc>;
+            interrupts = <0 265 4>;
+            status = "disabled";
+        };
+        spi@980000 {
+            compatible = "qcom,spi-geni";
+            reg = <0 0x980000 0 0x4000>;
+            interrupt-parent = <&intc>;
+            interrupts = <0 601 4>;
+            #address-cells = <1>;
+            #size-cells = <0>;
+            status = "disabled";
+            touchscreen@0 {
+                compatible = "goodix,gt9966S";
+                reg = <0>;
+                spi-max-frequency = <1000000>;
+                goodix,panel-max-x = <2560>;
+                goodix,panel-max-y = <1536>;
+                status = "disabled";
+            };
+        };
+        display@ae00000 {
+            compatible = "qcom,sde-kms";
+            reg = <0 0xae00000 0 0x84208>, <0 0xaeb0000 0 0x2008>,
+                  <0 0xaeac000 0 0x214>, <0 0xae8f000 0 0x2c>, <0 0xaf50000 0 0x38>;
+            interrupt-parent = <&intc>;
+            interrupts = <0 83 4>;
+            status = "disabled";
+        };
+        gpu@3d00000 {
+            compatible = "qcom,kgsl-3d0", "qcom,kgsl-3d";
+            reg = <0 0x3d00000 0 0x40000>, <0 0x3d61000 0 0x800>,
+                  <0 0x3de0000 0 0x10000>, <0 0x3d8b000 0 0x2000>, <0 0x6900000 0 0x80000>;
+            interrupt-parent = <&intc>;
+            interrupts = <0 300 4>;
+            status = "disabled";
+        };
+    };
+};

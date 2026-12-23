@@ -1,0 +1,86 @@
+{
+  "stock_host": {
+    "compatible": [
+      "qcom,ufshc"
+    ],
+    "clocks": [
+      "core_clk",
+      "bus_aggr_clk",
+      "iface_clk",
+      "core_clk_unipro",
+      "core_clk_ice",
+      "ref_clk",
+      "tx_lane0_sync_clk",
+      "rx_lane0_sync_clk",
+      "rx_lane1_sync_clk"
+    ],
+    "reg_names": [
+      "ufs_mem",
+      "ufs_ice"
+    ],
+    "reg32_cells": [
+      "0x1d84000",
+      "0x3000",
+      "0x1d90000",
+      "0x8000"
+    ],
+    "supplies": [
+      "qcom,vccq-parent-supply",
+      "qcom,vddp-ref-clk-supply",
+      "vcc-supply",
+      "vccq-supply",
+      "vccq2-supply",
+      "vdd-hba-supply"
+    ]
+  },
+  "stock_phy": {
+    "compatible": [
+      "qcom,ufs-phy-qmp-v4"
+    ],
+    "clocks": [
+      "ref_clk_src",
+      "ref_aux_clk"
+    ],
+    "reg_names": [
+      "phy_mem",
+      "ufs_ice"
+    ],
+    "reg32_cells": [
+      "0x1d87000",
+      "0xe00",
+      "0x1d90000",
+      "0x8000"
+    ],
+    "supplies": [
+      "vdda-phy-supply",
+      "vdda-pll-supply"
+    ]
+  },
+  "lanes_per_direction": 2,
+  "interrupt_cells": [
+    0,
+    265,
+    4
+  ],
+  "shared_reg_name": "ufs_ice",
+  "i001_status": "disabled in FDT and absent from ADT",
+  "catalog": [
+    {
+      "id": "ShengUfs",
+      "scope": "board",
+      "revision": "31f953f472bc6c06a0483585583283a7fb3ff2ce",
+      "hardware": [
+        "SM8550 UFS controller"
+      ],
+      "board_dependencies": [
+        "sheng userdata layout",
+        "SM8550 clocks and SMMU"
+      ],
+      "verified_devices": [
+        "sheng"
+      ]
+    }
+  ],
+  "olivine_driver_verified": false,
+  "physical_access": false
+}

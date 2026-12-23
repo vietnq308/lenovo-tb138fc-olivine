@@ -1,0 +1,83 @@
+{
+  "board": "olivine",
+  "model": "Lenovo TB138FC",
+  "zui": "14.0.820 ST",
+  "native_macos_boot": false,
+  "B001": {
+    "evidence": "Transcribed device photograph",
+    "observed": {
+      "status": "EFI APPLICATION STARTED",
+      "uefi_revision_hex": "00020046",
+      "memory_map_count_hex": "0031",
+      "memory_map_count": 49,
+      "map_crc32_hex": "57042764",
+      "efi_gop": "OK",
+      "resolution": [
+        2560,
+        1536
+      ],
+      "arch": "AARCH64",
+      "restart": "AUTOMATIC RESTART"
+    }
+  },
+  "C001": {
+    "evidence": "Reported device display",
+    "lines": [
+      "UNIXNU RAM BOOT",
+      "EFI HANDOFF OK"
+    ]
+  },
+  "D001": {
+    "evidence": "Reported device display",
+    "lines": [
+      "XNU 7195.81.3 / XNU TABLES OK"
+    ]
+  },
+  "E001": {
+    "evidence": "Reported device display",
+    "lines": [
+      "XNU ARM INIT / MMU ON / ENTRY OK"
+    ]
+  },
+  "F001": {
+    "screen": [
+      "XNU ARM VM INIT",
+      "CPU THREAD CLOCK OK"
+    ],
+    "registers": {
+      "ISAR1": "0000000000100001",
+      "MMFR0": "0000000000101122",
+      "CNTFRQ": "0124F800",
+      "MIDR": "51DF805E"
+    },
+    "boot_cores_tested": 1,
+    "xnu": "7195.81.3 arm64 BCM2837 development diagnostic",
+    "arm_vm_init_entered": true,
+    "arm_vm_init_completed": false,
+    "macos_started": false,
+    "readback_matched": 20,
+    "readback_bytes": 461774848,
+    "evidence": "Live display transcription. No capture included."
+  },
+  "G001": {
+    "screen": [
+      "XNU 16K MAP",
+      "16K HIGH MAP OK",
+      "NO PAC PAIR"
+    ],
+    "registers": {
+      "ISAR1": "0000000000100001",
+      "ISAR2": "0000000000000000",
+      "TCR_low32": "6517251A",
+      "MIDR": "51DF805E"
+    },
+    "boot_cores_tested": 1,
+    "xnu": "7195.81.3 arm64 BCM2837 development diagnostic",
+    "arm_vm_init_entered": true,
+    "arm_vm_init_completed": false,
+    "macos_started": false,
+    "readback_matched": 20,
+    "readback_bytes": 461774848,
+    "evidence": "Live display transcription. No capture included."
+  }
+}

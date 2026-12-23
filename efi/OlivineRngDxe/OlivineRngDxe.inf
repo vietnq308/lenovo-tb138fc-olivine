@@ -1,0 +1,29 @@
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+[Defines]
+  INF_VERSION = 0x0001001B
+  BASE_NAME = OlivineRngDxe
+  FILE_GUID = 6BCD7733-B64F-4DDD-A2EC-273A5A396B4A
+  MODULE_TYPE = DXE_DRIVER
+  VERSION_STRING = 1.0
+  ENTRY_POINT = OlivineRngEntry
+
+[Sources.AARCH64]
+  OlivineRngDxe.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  ArmSmcLib
+  BaseMemoryLib
+  UefiBootServicesTableLib
+  UefiDriverEntryPoint
+
+[Protocols]
+  gEfiRngProtocolGuid ## PRODUCES
+
+[Guids]
+  gEfiRngAlgorithmRaw ## CONSUMES
+
+[Depex]
+  TRUE

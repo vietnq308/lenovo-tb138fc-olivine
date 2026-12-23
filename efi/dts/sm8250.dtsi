@@ -1,0 +1,93 @@
+// SPDX-License-Identifier: BSD-2-Clause-Patent
+// Copyright (c) 2026, UniXNU contributors. All rights reserved.
+// Adapted from DevEslam1/UniXNU-pipa-macos27, socs/sm8250/dts/sm8250.dtsi
+// Lenovo: retain verified CPU topology, PSCI and GIC. Exclude Pipa Wi-Fi and UFS.
+/ {
+	#address-cells = <2>;
+	#size-cells = <2>;
+
+	cpus {
+		#address-cells = <1>;
+		#size-cells = <0>;
+		timebase-frequency = <19200000>;
+
+		cpu0: cpu@0 {
+			device_type = "cpu";
+			compatible = "arm,cortex-a55";
+			reg = <0x000>;
+			unixnu,cluster-type = "E";
+		};
+
+		cpu1: cpu@100 {
+			device_type = "cpu";
+			compatible = "arm,cortex-a55";
+			reg = <0x100>;
+			unixnu,cluster-type = "E";
+		};
+
+		cpu2: cpu@200 {
+			device_type = "cpu";
+			compatible = "arm,cortex-a55";
+			reg = <0x200>;
+			unixnu,cluster-type = "E";
+		};
+
+		cpu3: cpu@300 {
+			device_type = "cpu";
+			compatible = "arm,cortex-a55";
+			reg = <0x300>;
+			unixnu,cluster-type = "E";
+		};
+
+		cpu4: cpu@400 {
+			device_type = "cpu";
+			compatible = "arm,cortex-a77";
+			reg = <0x400>;
+			unixnu,cluster-type = "P";
+		};
+
+		cpu5: cpu@500 {
+			device_type = "cpu";
+			compatible = "arm,cortex-a77";
+			reg = <0x500>;
+			unixnu,cluster-type = "P";
+		};
+
+		cpu6: cpu@600 {
+			device_type = "cpu";
+			compatible = "arm,cortex-a77";
+			reg = <0x600>;
+			unixnu,cluster-type = "P";
+		};
+
+		cpu7: cpu@700 {
+			device_type = "cpu";
+			compatible = "arm,cortex-a77";
+			reg = <0x700>;
+			unixnu,cluster-type = "P";
+		};
+	};
+
+	psci {
+		compatible = "arm,psci-1.0";
+		method = "smc";
+	};
+
+	soc {
+		#address-cells = <2>;
+		#size-cells = <2>;
+		ranges;
+
+		// sm8250.dtsi line 6126: GICv3 distributor 0x17a00000/0x10000, redistributor 0x17a60000/0x100000 (8 x 128 KiB).
+		intc: interrupt-controller@17a00000 {
+			compatible = "arm,gic-v3";
+			unixnu,adt-name = "intc";
+			#interrupt-cells = <3>;
+			#address-cells = <0>;
+			interrupt-controller;
+			reg = <0x0 0x17a00000 0x0 0x10000>,
+			      <0x0 0x17a60000 0x0 0x100000>;
+			redistributor-stride = <0x0 0x20000>;
+		};
+	};
+};

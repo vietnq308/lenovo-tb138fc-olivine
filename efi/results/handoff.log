@@ -1,0 +1,41 @@
+PASS EFI GetInfo, algorithm selection, invalid inputs and 11 unaligned lengths with guard bytes
+PASS EFI RNG no_smccc BDS aborted before loading UniXNU and before allocating the kernel window
+PASS EFI RNG old_smccc BDS aborted before loading UniXNU and before allocating the kernel window
+PASS EFI RNG missing BDS aborted before loading UniXNU and before allocating the kernel window
+PASS EFI RNG unsupported_version BDS aborted before loading UniXNU and before allocating the kernel window
+PASS EFI RNG no_rnd64 BDS aborted before loading UniXNU and before allocating the kernel window
+PASS EFI RNG zero BDS aborted before loading UniXNU and before allocating the kernel window
+PASS EFI RNG ones BDS aborted before loading UniXNU and before allocating the kernel window
+PASS EFI RNG repeat BDS aborted before loading UniXNU and before allocating the kernel window
+PASS EFI RNG late_error BDS aborted before loading UniXNU and before allocating the kernel window
+PASS EFI RNG bad_status BDS aborted before loading UniXNU and before allocating the kernel window
+PASS EFI RNG exhausted BDS aborted before loading UniXNU and before allocating the kernel window
+PASS EFI RNG stall_error BDS aborted before loading UniXNU and before allocating the kernel window
+PASS BDS LoadImage source buffer equals UniXNU.efi
+PASS OlivineRngDxe retry firmware transport simulated, 11 blocks, retries 3
+PASS 256 MiB AllocateAddress inside reserved-checked RAM
+PASS UniXNU countdown, DarwinBoot protocol, Mach-O, ADT and ExitBootServices request
+DarwinEnter 0xd1008000 0xd1005000 0xd1004000 0x10000000 0x9c000000 0xf00000
+PASS unmodified DarwinBoot, boot_args 0x480, EFI RNG bytes verified, ADT length 12580
+PASS freestanding ARM64 test reader compiled with Apple xnu-12377.121.6 boot.h, Lenovo display, memory and interrupts
+PASS rejected missing memSizeActual 11
+PASS rejected wrong display height 13
+PASS rejected truncated tree 15
+PASS rejected Pipa memory span 16
+PASS rejected bad GIC register 17
+PASS rejected zero RNG data 18
+PASS clean replay after six negative cases. No XNU or OS executed.
+PASS BDS LoadImage source buffer equals UniXNU.efi
+PASS OlivineRngDxe fresh firmware transport simulated, 11 blocks, retries 0
+PASS 256 MiB AllocateAddress inside reserved-checked RAM
+PASS UniXNU countdown, DarwinBoot protocol, Mach-O, ADT and ExitBootServices request
+DarwinEnter 0xd1008000 0xd1005000 0xd1004000 0x10000000 0x9c000000 0xf00000
+PASS unmodified DarwinBoot, boot_args 0x480, EFI RNG bytes verified, ADT length 12580
+PASS freestanding ARM64 test reader compiled with Apple xnu-12377.121.6 boot.h, Lenovo display, memory and interrupts
+PASS rejected missing memSizeActual 11
+PASS rejected wrong display height 13
+PASS rejected truncated tree 15
+PASS rejected Pipa memory span 16
+PASS rejected bad GIC register 17
+PASS rejected zero RNG data 18
+PASS clean replay after six negative cases. No XNU or OS executed.

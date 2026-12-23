@@ -1,0 +1,21 @@
+version = 1
+
+[boot]
+default = "olivine"
+timeout = 6
+fallback_timeout = 5
+rotate = 0
+
+[ui]
+title = "UniXNU  /  Lenovo TB138FC  /  C001"
+layout = "landscape"
+console = "graphics"
+theme = "default"
+logo = true
+
+[[entry]]
+id = "olivine"
+title = "RAM handoff test"
+type = "efi"
+path = "fv:A9AB437E-559A-4255-A05C-85098D279846"
+args = "OLIVINE-C001-FROM-UNIXNU"

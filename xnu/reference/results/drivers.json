@@ -1,0 +1,36 @@
+{
+  "compile_only": true,
+  "configuration": "VMAPPLE reference, XNU 12377.121.6",
+  "drivers": [
+    {
+      "driver": "ArmDTPlatform",
+      "revision": "e8bd8d5de395c6cbc00d762c1bef57dbd15a448d",
+      "source_sha256": "5f3d2c5356e4e25865c987ae61a093bd6342bf7f45bfe096ab24e7f2b134ea5a",
+      "compiled": true,
+      "warning_count": 2,
+      "object_sha256": "82d624112818951551ba3ea5dc806eabf1b52261a36d0f79d479c8d60b39d2ff",
+      "bytes": 238304,
+      "arch": "arm64e"
+    },
+    {
+      "driver": "ArmCpu",
+      "revision": "13a27d44b1693cfe9073af6ab6264f8a307eccf7",
+      "source_sha256": "8c8948b6ad0ba0281495d9217538e5893ac4a17aa52910a133b9b964127f2fec",
+      "compiled": true,
+      "warning_count": 15,
+      "object_sha256": "a34a99433b26a02d3726ac6b873515445c92129435f0a249a16b541a7e9051de",
+      "bytes": 403120,
+      "arch": "arm64e"
+    },
+    {
+      "driver": "ArmCpu",
+      "revision": "42c850d574d20ad2f4e0eda483b2238875b57111",
+      "source_sha256": "917854c57b4e609eed29b2bf34fbca3048c5df222ff51c905e704b84465c72d0",
+      "compiled": true,
+      "warning_count": 15,
+      "object_sha256": "4d9a99234a64ad50fce9fb26e52d1ad873bedf6daa932c9f582ae4405c27e25b",
+      "bytes": 387544,
+      "arch": "arm64e"
+    }
+  ]
+}

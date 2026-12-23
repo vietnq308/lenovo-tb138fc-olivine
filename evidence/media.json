@@ -1,0 +1,57 @@
+{
+  "offline_hash_matches": 20,
+  "checked_bytes": 461774848,
+  "block_bytes": 4096,
+  "luns": [
+    {
+      "lun": 0,
+      "gpt_mirror_ok": true,
+      "partition_count": 18,
+      "largest_unallocated_bytes": 0,
+      "selected_sizes_bytes": {
+        "recovery_a": 104857600,
+        "recovery_b": 104857600,
+        "super": 8589934592,
+        "userdata": 116237611008
+      }
+    },
+    {
+      "lun": 1,
+      "gpt_mirror_ok": true,
+      "partition_count": 2,
+      "largest_unallocated_bytes": 4542464,
+      "selected_sizes_bytes": {}
+    },
+    {
+      "lun": 2,
+      "gpt_mirror_ok": true,
+      "partition_count": 2,
+      "largest_unallocated_bytes": 4542464,
+      "selected_sizes_bytes": {}
+    },
+    {
+      "lun": 3,
+      "gpt_mirror_ok": true,
+      "partition_count": 4,
+      "largest_unallocated_bytes": 30126080,
+      "selected_sizes_bytes": {}
+    },
+    {
+      "lun": 4,
+      "gpt_mirror_ok": true,
+      "partition_count": 60,
+      "largest_unallocated_bytes": 632041472,
+      "selected_sizes_bytes": {
+        "boot_a": 100663296,
+        "boot_b": 100663296
+      }
+    },
+    {
+      "lun": 5,
+      "gpt_mirror_ok": true,
+      "partition_count": 9,
+      "largest_unallocated_bytes": 20684800,
+      "selected_sizes_bytes": {}
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+PASS pinned xnu-12377.121.6 sources and headers
+macosx 15.5 Apple clang version 17.0.0 (clang-1700.0.13.5)
+PASS macosx device_tree.c arm64
+PASS macosx pe_identify_machine.c arm64
+PASS macosx reader.c arm64
+PASS read live DarwinBoot output from I001 simulation fresh 12580 bytes
+PASS XNU SecureDT and SoC base, 8 CPUs, 19200000 Hz, GICv3, PSCI, RAM, chosen and framebuffer
+HOLD pe_identify_machine: cpu0 bus-frequency=absent/zero clock-frequency=absent/zero
+PASS Lenovo clock metadata expected return 26
+PASS wrong memory span expected return 14
+PASS wrong CHRP bank size expected return 15
+PASS empty entropy field expected return 16
+PASS incorrect GICv3 mapping expected return 18
+PASS incorrect final MPIDR expected return 20
+PASS incorrect timebase expected return 24
+PASS tablet height mismatch expected return 11
+PASS missing data expected return 12
+PASS XNU SecureDT and SoC base, 8 CPUs, 19200000 Hz, GICv3, PSCI, RAM, chosen and framebuffer
+HOLD pe_identify_machine: cpu0 bus-frequency=absent/zero clock-frequency=present
+PASS synthetic clocks 32-bit expected return 26
+PASS XNU SecureDT and SoC base, 8 CPUs, 19200000 Hz, GICv3, PSCI, RAM, chosen and framebuffer
+HOLD pe_identify_machine: cpu0 bus-frequency=present clock-frequency=absent/zero
+PASS synthetic clocks 32-bit expected return 26
+PASS XNU SecureDT and SoC base, 8 CPUs, 19200000 Hz, GICv3, PSCI, RAM, chosen and framebuffer
+PASS pe_identify_machine timebase 19200000, input bus 100000000, CPU 800000000 (0 means unknown)
+PASS synthetic clocks 32-bit expected return 0
+PASS XNU SecureDT and SoC base, 8 CPUs, 19200000 Hz, GICv3, PSCI, RAM, chosen and framebuffer
+PASS pe_identify_machine timebase 19200000, input bus 200000000, CPU 1600000000 (0 means unknown)
+PASS synthetic clocks 64-bit expected return 0
+PASS read live DarwinBoot output from I001 simulation retry 12580 bytes
+PASS XNU SecureDT and SoC base, 8 CPUs, 19200000 Hz, GICv3, PSCI, RAM, chosen and framebuffer
+HOLD pe_identify_machine: cpu0 bus-frequency=absent/zero clock-frequency=absent/zero
+PASS Lenovo clock metadata expected return 26
+PASS fresh entropy per simulation. No device, OS image, live IRQs or kernel launch.
+PASS pinned xnu-12377.121.6 sources and headers
+TB138FC simulation only: conditional clock ratio handling
+macosx 15.5 Apple clang version 17.0.0 (clang-1700.0.13.5)
+PASS macosx device_tree.c arm64
+PASS macosx pe_identify_machine.c arm64
+PASS macosx reader.c arm64
+PASS read live DarwinBoot output from I001 simulation fresh 12580 bytes
+PASS XNU SecureDT and SoC base, 8 CPUs, 19200000 Hz, GICv3, PSCI, RAM, chosen and framebuffer
+PASS pe_identify_machine timebase 19200000, input bus 0, CPU 0 (0 means unknown)
+PASS Lenovo clock metadata expected return 0
+PASS wrong memory span expected return 14
+PASS wrong CHRP bank size expected return 15
+PASS empty entropy field expected return 16
+PASS incorrect GICv3 mapping expected return 18
+PASS incorrect final MPIDR expected return 20
+PASS incorrect timebase expected return 24
+PASS tablet height mismatch expected return 11
+PASS missing data expected return 12
+PASS XNU SecureDT and SoC base, 8 CPUs, 19200000 Hz, GICv3, PSCI, RAM, chosen and framebuffer
+PASS pe_identify_machine timebase 19200000, input bus 0, CPU 800000000 (0 means unknown)
+PASS synthetic clocks 32-bit expected return 0
+PASS XNU SecureDT and SoC base, 8 CPUs, 19200000 Hz, GICv3, PSCI, RAM, chosen and framebuffer
+PASS pe_identify_machine timebase 19200000, input bus 100000000, CPU 0 (0 means unknown)
+PASS synthetic clocks 32-bit expected return 0
+PASS XNU SecureDT and SoC base, 8 CPUs, 19200000 Hz, GICv3, PSCI, RAM, chosen and framebuffer
+PASS pe_identify_machine timebase 19200000, input bus 9600000, CPU 800000000 (0 means unknown)
+PASS synthetic clocks 32-bit expected return 0
+PASS XNU SecureDT and SoC base, 8 CPUs, 19200000 Hz, GICv3, PSCI, RAM, chosen and framebuffer
+PASS pe_identify_machine timebase 19200000, input bus 100000000, CPU 800000000 (0 means unknown)
+PASS synthetic clocks 32-bit expected return 0
+PASS XNU SecureDT and SoC base, 8 CPUs, 19200000 Hz, GICv3, PSCI, RAM, chosen and framebuffer
+PASS pe_identify_machine timebase 19200000, input bus 200000000, CPU 1600000000 (0 means unknown)
+PASS synthetic clocks 64-bit expected return 0
+PASS read live DarwinBoot output from I001 simulation retry 12580 bytes
+PASS XNU SecureDT and SoC base, 8 CPUs, 19200000 Hz, GICv3, PSCI, RAM, chosen and framebuffer
+PASS pe_identify_machine timebase 19200000, input bus 0, CPU 0 (0 means unknown)
+PASS Lenovo clock metadata expected return 0
+PASS fresh entropy per simulation. No device, OS image, live IRQs or kernel launch.

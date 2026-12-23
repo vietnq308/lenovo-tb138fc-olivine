@@ -1,0 +1,10 @@
+PASS .820 DTB 0 + DTBO 9, merged nodes 4650
+PASS merged DTB0+DTBO9 4650 nodes. Eight MPIDRs, PSCI, timer, GIC and redistributor stride
+PASS SPI, Goodix, UFS, DPU, GPU addresses and IRQs match Android. Disabled peripherals stay private
+PASS memory in 384 MiB UEFI conventional RAM, splash and 69 MiB gap excluded
+PASS mismatch rejected /memory@d0000000 reg
+PASS mismatch rejected /memory@d0000000 reg
+PASS mismatch rejected /cpus/cpu@700 reg
+PASS mismatch rejected /soc/ufs@1d84000 status
+PASS mismatch rejected /soc/spi@980000/touchscreen@0 compatible
+PASS mismatch rejected /timer clock-frequency

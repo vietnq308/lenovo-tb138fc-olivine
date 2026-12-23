@@ -1,0 +1,8 @@
+{
+  "device": "TB138FC",
+  "source": "Android getevent -lp capabilities only, ZUI .820, 2026-12-23",
+  "goodix_ts": {"x_max": 1536, "y_max": 2560, "mt_slots": 10},
+  "goodix_ts,pen": {"x_max": 1536, "y_max": 2560, "pressure_max": 4096},
+  "framebuffer": {"width": 2560, "height": 1536, "row_bytes": 10240},
+  "rotation_direction_measured": false
+}

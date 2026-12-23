@@ -1,0 +1,21 @@
+[Defines]
+  INF_VERSION = 0x0001001B
+  BASE_NAME = Olivine
+  FILE_GUID = a9ab437e-559a-4255-a05c-85098d279846
+  MODULE_TYPE = UEFI_APPLICATION
+  VERSION_STRING = 0.1
+  ENTRY_POINT = OlivineEntry
+[Sources]
+  Olivine.c
+  Trial.h
+  screen.h
+[Packages]
+  MdePkg/MdePkg.dec
+[LibraryClasses]
+  UefiApplicationEntryPoint
+  UefiBootServicesTableLib
+  CacheMaintenanceLib
+  BaseMemoryLib
+[Protocols]
+  gEfiLoadedImageProtocolGuid
+  gEfiGraphicsOutputProtocolGuid

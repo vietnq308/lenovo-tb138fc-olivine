@@ -1,0 +1,111 @@
+{
+  "el1": {
+    "MIDR": "51DF805E",
+    "ISAR1": "0000000000100001",
+    "ISAR2": "0000000000000000"
+  },
+  "catalog": {
+    "os": "macos-27.3-26C5035r",
+    "arch": "arm64e",
+    "xnu": "12377.121.6",
+    "records": 481,
+    "soc_records": 60,
+    "soc_default_macos": [],
+    "board_records": []
+  },
+  "linux": {
+    "android": [
+      "TB138FC",
+      "olivine",
+      "TB138FC_CN_OPEN_USER_Q00024.0_S_ZUI_14.0.820_ST_230117",
+      "_a",
+      "1",
+      "4.19.157-perf+",
+      "0-7"
+    ],
+    "at_hwcap": "0x119fff",
+    "cores": [
+      {
+        "cpu": 0,
+        "midr": "0x51df805e",
+        "revidr": "0x1f",
+        "package": 0,
+        "core": 0,
+        "max_khz": 1804800
+      },
+      {
+        "cpu": 1,
+        "midr": "0x51df805e",
+        "revidr": "0x1f",
+        "package": 0,
+        "core": 1,
+        "max_khz": 1804800
+      },
+      {
+        "cpu": 2,
+        "midr": "0x51df805e",
+        "revidr": "0x1f",
+        "package": 0,
+        "core": 2,
+        "max_khz": 1804800
+      },
+      {
+        "cpu": 3,
+        "midr": "0x51df805e",
+        "revidr": "0x1f",
+        "package": 0,
+        "core": 3,
+        "max_khz": 1804800
+      },
+      {
+        "cpu": 4,
+        "midr": "0x411fd0d0",
+        "revidr": "0x3",
+        "package": 1,
+        "core": 0,
+        "max_khz": 2419200
+      },
+      {
+        "cpu": 5,
+        "midr": "0x411fd0d0",
+        "revidr": "0x3",
+        "package": 1,
+        "core": 1,
+        "max_khz": 2419200
+      },
+      {
+        "cpu": 6,
+        "midr": "0x411fd0d0",
+        "revidr": "0x3",
+        "package": 1,
+        "core": 2,
+        "max_khz": 2419200
+      },
+      {
+        "cpu": 7,
+        "midr": "0x411fd0d0",
+        "revidr": "0x3",
+        "package": 2,
+        "core": 0,
+        "max_khz": 3187200
+      }
+    ]
+  },
+  "assessment": {
+    "el1_scope": "one boot core, G001; MIDR and ISAR1 corroborated by F001",
+    "boot_core_reports_pac_pair": false,
+    "android_reports_paca": false,
+    "android_reports_pacg": false,
+    "arm_cortex_a77_by_midr": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "registers_read_from_android": [
+      "MIDR",
+      "REVIDR"
+    ],
+    "eligibility": "boot core fails required arm64e feature"
+  }
+}
